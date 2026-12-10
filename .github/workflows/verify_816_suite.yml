@@ -1,0 +1,29 @@
+name: Theta-Next 816-Check Verification CI
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install Dependencies & CPU PyTorch
+        run: |
+          pip install --upgrade pip
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install numpy scipy pytest
+          pip install -e .
+      - name: Run Dual-Backend CI Self-Check & Unit Tests
+        run: |
+          theta-next selfcheck
+          pytest tests/ -v
+      - name: Run Complete 816/816 Triple-Seed Numerical Verification Suite
+        run: |
+          python verification/run_all_816_checks.py

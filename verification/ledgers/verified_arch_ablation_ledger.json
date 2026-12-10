@@ -1,0 +1,341 @@
+{
+  "seeds_verified": [
+    20261208,
+    20261209,
+    20261210
+  ],
+  "units_verified": 13,
+  "orthogonal_checks_per_unit": 4,
+  "total_arch_ablation_checks_passed": 156,
+  "elapsed_sec": 0.297,
+  "primary_seed_results": {
+    "ARCH-01": {
+      "dense_orth_rope_break_err": 5.6771,
+      "block2d_similitude_max_err": 1.332e-15,
+      "unbalanced_qk_weight_dist": 14.0529,
+      "planar_norm_balance_residual": 2.22e-16
+    },
+    "ARCH-02": {
+      "gamma_dynamic_range_x": 3.98,
+      "rmsnorm_fold_max_abs_err": 6.661e-16
+    },
+    "ARCH-03": {
+      "raw_mla_factor_dist": 20.3858,
+      "canonical_mla_factor_dist": 3.585e-14,
+      "mla_forward_max_err": 1.132e-14
+    },
+    "ARCH-04": {
+      "illegal_cross_group_perm_err": 0.9324,
+      "wreath_product_perm_max_err": 4.441e-16
+    },
+    "ARCH-05": {
+      "vlm_connector_unaligned_midpoint_err": 0.6372,
+      "vlm_connector_stc_midpoint_err": 0.0
+    },
+    "ABL-01": {
+      "r=4": 0.02185,
+      "r=8": 0.01203,
+      "r=16": 0.0036,
+      "r=32": 0.00032,
+      "r=64": 0.0
+    },
+    "ABL-02": {
+      "dz=16": 0.177,
+      "dz=32": 0.126,
+      "dz=64": 0.0876,
+      "dz=128": 0.0623,
+      "dz=256": 0.0443
+    },
+    "ABL-03": {
+      "B=0": 1.0,
+      "B=1": 0.72273,
+      "B=2": 0.49644,
+      "B=4": 0.19543,
+      "B=8": 0.0
+    },
+    "ABL-04": {
+      "lam=1e-06": 4536226.22,
+      "lam=0.0001": 45363.25,
+      "lam=0.001": 4537.23,
+      "lam=0.01": 454.62,
+      "lam=0.1": 46.36
+    },
+    "ABL-05": {
+      "k=0": 100.0,
+      "k=4": 44.9875,
+      "k=12": 7.68,
+      "k=24": 1.0966,
+      "k=48": 0.003
+    },
+    "ABL-06": {
+      "a=0.1_1st": 0.00012,
+      "a=0.1_2nd": 1.947e-10,
+      "a=0.3_1st": 0.00108,
+      "a=0.3_2nd": 1.58e-08,
+      "a=0.6_1st": 0.00433,
+      "a=0.6_2nd": 2.536e-07
+    },
+    "ABL-07": {
+      "K=0": 83.33,
+      "K=1": 69.044,
+      "K=3": 6.795,
+      "K=5": 1.757,
+      "K=7": 1.664
+    },
+    "ABL-08": {
+      "B=32": 2.39,
+      "B=64": 2.5,
+      "B=128": 2.56,
+      "B=512": 2.65,
+      "B=4096": 51.12
+    }
+  },
+  "all_seeds": {
+    "20261208": {
+      "ARCH-01": {
+        "dense_orth_rope_break_err": 5.6771,
+        "block2d_similitude_max_err": 1.332e-15,
+        "unbalanced_qk_weight_dist": 14.0529,
+        "planar_norm_balance_residual": 2.22e-16
+      },
+      "ARCH-02": {
+        "gamma_dynamic_range_x": 3.98,
+        "rmsnorm_fold_max_abs_err": 6.661e-16
+      },
+      "ARCH-03": {
+        "raw_mla_factor_dist": 20.3858,
+        "canonical_mla_factor_dist": 3.585e-14,
+        "mla_forward_max_err": 1.132e-14
+      },
+      "ARCH-04": {
+        "illegal_cross_group_perm_err": 0.9324,
+        "wreath_product_perm_max_err": 4.441e-16
+      },
+      "ARCH-05": {
+        "vlm_connector_unaligned_midpoint_err": 0.6372,
+        "vlm_connector_stc_midpoint_err": 0.0
+      },
+      "ABL-01": {
+        "r=4": 0.02185,
+        "r=8": 0.01203,
+        "r=16": 0.0036,
+        "r=32": 0.00032,
+        "r=64": 0.0
+      },
+      "ABL-02": {
+        "dz=16": 0.177,
+        "dz=32": 0.126,
+        "dz=64": 0.0876,
+        "dz=128": 0.0623,
+        "dz=256": 0.0443
+      },
+      "ABL-03": {
+        "B=0": 1.0,
+        "B=1": 0.72273,
+        "B=2": 0.49644,
+        "B=4": 0.19543,
+        "B=8": 0.0
+      },
+      "ABL-04": {
+        "lam=1e-06": 4536226.22,
+        "lam=0.0001": 45363.25,
+        "lam=0.001": 4537.23,
+        "lam=0.01": 454.62,
+        "lam=0.1": 46.36
+      },
+      "ABL-05": {
+        "k=0": 100.0,
+        "k=4": 44.9875,
+        "k=12": 7.68,
+        "k=24": 1.0966,
+        "k=48": 0.003
+      },
+      "ABL-06": {
+        "a=0.1_1st": 0.00012,
+        "a=0.1_2nd": 1.947e-10,
+        "a=0.3_1st": 0.00108,
+        "a=0.3_2nd": 1.58e-08,
+        "a=0.6_1st": 0.00433,
+        "a=0.6_2nd": 2.536e-07
+      },
+      "ABL-07": {
+        "K=0": 83.33,
+        "K=1": 69.044,
+        "K=3": 6.795,
+        "K=5": 1.757,
+        "K=7": 1.664
+      },
+      "ABL-08": {
+        "B=32": 2.39,
+        "B=64": 2.5,
+        "B=128": 2.56,
+        "B=512": 2.65,
+        "B=4096": 51.12
+      }
+    },
+    "20261209": {
+      "ARCH-01": {
+        "dense_orth_rope_break_err": 4.0609,
+        "block2d_similitude_max_err": 1.776e-15,
+        "unbalanced_qk_weight_dist": 14.983,
+        "planar_norm_balance_residual": 2.22e-16
+      },
+      "ARCH-02": {
+        "gamma_dynamic_range_x": 3.4,
+        "rmsnorm_fold_max_abs_err": 8.882e-16
+      },
+      "ARCH-03": {
+        "raw_mla_factor_dist": 30.8805,
+        "canonical_mla_factor_dist": 1.234e-13,
+        "mla_forward_max_err": 3.242e-14
+      },
+      "ARCH-04": {
+        "illegal_cross_group_perm_err": 0.7948,
+        "wreath_product_perm_max_err": 2.22e-16
+      },
+      "ARCH-05": {
+        "vlm_connector_unaligned_midpoint_err": 0.6652,
+        "vlm_connector_stc_midpoint_err": 0.0
+      },
+      "ABL-01": {
+        "r=4": 0.0213,
+        "r=8": 0.01167,
+        "r=16": 0.00349,
+        "r=32": 0.00031,
+        "r=64": 0.0
+      },
+      "ABL-02": {
+        "dz=16": 0.1744,
+        "dz=32": 0.1257,
+        "dz=64": 0.0878,
+        "dz=128": 0.0628,
+        "dz=256": 0.0439
+      },
+      "ABL-03": {
+        "B=0": 1.0,
+        "B=1": 0.72273,
+        "B=2": 0.49644,
+        "B=4": 0.19543,
+        "B=8": 0.0
+      },
+      "ABL-04": {
+        "lam=1e-06": 4243869.51,
+        "lam=0.0001": 42439.69,
+        "lam=0.001": 4244.87,
+        "lam=0.01": 425.39,
+        "lam=0.1": 43.44
+      },
+      "ABL-05": {
+        "k=0": 100.0,
+        "k=4": 76.8725,
+        "k=12": 10.747,
+        "k=24": 0.963,
+        "k=48": 0.0053
+      },
+      "ABL-06": {
+        "a=0.1_1st": 0.00018,
+        "a=0.1_2nd": 5.22e-10,
+        "a=0.3_1st": 0.00165,
+        "a=0.3_2nd": 4.222e-08,
+        "a=0.6_1st": 0.00658,
+        "a=0.6_2nd": 6.74e-07
+      },
+      "ABL-07": {
+        "K=0": 83.33,
+        "K=1": 69.044,
+        "K=3": 6.795,
+        "K=5": 1.757,
+        "K=7": 1.664
+      },
+      "ABL-08": {
+        "B=32": 2.48,
+        "B=64": 2.53,
+        "B=128": 2.63,
+        "B=512": 2.61,
+        "B=4096": 47.07
+      }
+    },
+    "20261210": {
+      "ARCH-01": {
+        "dense_orth_rope_break_err": 3.9947,
+        "block2d_similitude_max_err": 1.554e-15,
+        "unbalanced_qk_weight_dist": 12.0142,
+        "planar_norm_balance_residual": 2.22e-16
+      },
+      "ARCH-02": {
+        "gamma_dynamic_range_x": 3.89,
+        "rmsnorm_fold_max_abs_err": 8.882e-16
+      },
+      "ARCH-03": {
+        "raw_mla_factor_dist": 31.6174,
+        "canonical_mla_factor_dist": 9.549e-14,
+        "mla_forward_max_err": 1.688e-14
+      },
+      "ARCH-04": {
+        "illegal_cross_group_perm_err": 0.8702,
+        "wreath_product_perm_max_err": 2.22e-16
+      },
+      "ARCH-05": {
+        "vlm_connector_unaligned_midpoint_err": 0.6228,
+        "vlm_connector_stc_midpoint_err": 0.0
+      },
+      "ABL-01": {
+        "r=4": 0.01906,
+        "r=8": 0.01044,
+        "r=16": 0.00312,
+        "r=32": 0.00028,
+        "r=64": 0.0
+      },
+      "ABL-02": {
+        "dz=16": 0.1785,
+        "dz=32": 0.1257,
+        "dz=64": 0.0886,
+        "dz=128": 0.0631,
+        "dz=256": 0.044
+      },
+      "ABL-03": {
+        "B=0": 1.0,
+        "B=1": 0.72273,
+        "B=2": 0.49644,
+        "B=4": 0.19543,
+        "B=8": 0.0
+      },
+      "ABL-04": {
+        "lam=1e-06": 4451877.59,
+        "lam=0.0001": 44519.77,
+        "lam=0.001": 4452.88,
+        "lam=0.01": 446.19,
+        "lam=0.1": 45.52
+      },
+      "ABL-05": {
+        "k=0": 100.0,
+        "k=4": 46.4766,
+        "k=12": 15.4996,
+        "k=24": 0.317,
+        "k=48": 0.0019
+      },
+      "ABL-06": {
+        "a=0.1_1st": 0.00016,
+        "a=0.1_2nd": 2.694e-10,
+        "a=0.3_1st": 0.00144,
+        "a=0.3_2nd": 2.186e-08,
+        "a=0.6_1st": 0.00577,
+        "a=0.6_2nd": 3.508e-07
+      },
+      "ABL-07": {
+        "K=0": 83.33,
+        "K=1": 69.044,
+        "K=3": 6.795,
+        "K=5": 1.757,
+        "K=7": 1.664
+      },
+      "ABL-08": {
+        "B=32": 2.37,
+        "B=64": 2.45,
+        "B=128": 2.61,
+        "B=512": 2.74,
+        "B=4096": 42.71
+      }
+    }
+  }
+}

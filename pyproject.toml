@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "theta-next"
+version = "1.0.0"
+description = "Reference operators and 816-run verification suite for Theta-Next Weight Space Foundation Models"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = [
+  "numpy>=1.24",
+  "scipy>=1.10",
+]
+
+[project.optional-dependencies]
+torch = ["torch>=2.1"]
+dev = ["pytest>=7.0", "torch>=2.1"]
+
+[project.scripts]
+theta-next = "theta_next.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["theta_next*"]

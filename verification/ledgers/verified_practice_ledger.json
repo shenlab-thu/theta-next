@@ -1,0 +1,437 @@
+{
+  "seeds_verified": [
+    20261208,
+    20261209,
+    20261210
+  ],
+  "orthogonal_checks_per_unit": 4,
+  "units_verified": 15,
+  "total_practice_pipeline_checks_passed": 180,
+  "elapsed_sec": 0.604,
+  "primary_seed_results": {
+    "PRACTICE-01": {
+      "steering_angle_rad": 0.28,
+      "naive_base_curvature_loss": 99.4465,
+      "binls_base_curvature_loss": 4.985e-05,
+      "target_projection_gain_naive": 2.6111,
+      "target_projection_gain_binls": 3.1266,
+      "base_leakage_norm": 6.289e-16
+    },
+    "PRACTICE-02": {
+      "layer_bf16_gib": 1.594,
+      "total_80l_bf16_gib": 127.5,
+      "bus_fp32_mib": 6.25,
+      "peak_vram_gib": 9.31,
+      "harm_redline_leakage": 9.437e-17,
+      "two_pass_nvme_sec_at_6p2gibs": 41.13
+    },
+    "PRACTICE-03": {
+      "unaligned_merge_rel_err": 1.1877,
+      "stc_isotropic_merge_rel_err": 0.3002,
+      "stc_curvature_frechet_rel_err": 1e-06,
+      "frechet_error_reduction_vs_iso_x": 333334.0
+    },
+    "PRACTICE-04": {
+      "n_shot": 32,
+      "initial_test_mse": 0.025,
+      "raw_ft_overfit_test_mse": 0.0347,
+      "ttla_10step_test_mse": 0.0242,
+      "overfit_error_reduction_x": 1.44,
+      "sgmv_64tenants_r16_vram_mib": 1024.0
+    },
+    "PRACTICE-05": {
+      "vit384_eliminated_pad_pct": 25.0,
+      "width_compression_pct": 25.0,
+      "naive_truncation_rel_err": 0.5996,
+      "spectral_recompile_rel_err": 0.0009,
+      "error_reduction_x": 702.02
+    },
+    "PRACTICE-06": {
+      "raw_hessian_cond": 900.0,
+      "preconditioned_latent_cond": 1.0,
+      "raw_steps_to_1pct": 1402,
+      "latent_steps_to_1pct": 3,
+      "step_speedup_x": 467.3
+    },
+    "PRACTICE-07": {
+      "split_factor_k": 3,
+      "router_bias_shift": -1.098612,
+      "exact_split_max_output_drift": 4.441e-16,
+      "zero_sum_symbreak_max_output_drift": 8.882e-16
+    },
+    "PRACTICE-08": {
+      "raw_weight_abs_cosine_obfuscated": 0.0106,
+      "cross_layer_trace_gram_cos": 0.99662,
+      "max_indep_trace_gram_cos": 0.1104,
+      "forensic_z_score_sigma": 19.12
+    },
+    "PRACTICE-09": {
+      "mp_upper_edge": 0.0576,
+      "trojan_top1_sv": 0.3296,
+      "top1_normalized_ipr": 31.1,
+      "bulk_gaussian_ipr": 2.92,
+      "trojan_gain_suppression_pct": 98.43,
+      "benign_full_layer_rel_drift": 0.00513
+    },
+    "PIPELINE_JS_TRAP": {
+      "controlled_weight_r2": 0.892,
+      "sharp_dir_js_div": 0.4021,
+      "flat_dir_js_div": 0.00063,
+      "js_ratio_at_equal_r2": 637.6
+    },
+    "PIPELINE_SPECS": [
+      {
+        "name": "Theta-Next-3B",
+        "exact_params_b": 3.03,
+        "resident_bf16_gib": 5.64,
+        "streaming_edit_peak_gib": 9.37,
+        "n_gpus_fp8": 32,
+        "total_train_tokens_b": 167.8,
+        "computed_train_days": 2.16
+      },
+      {
+        "name": "Theta-Next-14B",
+        "exact_params_b": 13.85,
+        "resident_bf16_gib": 25.79,
+        "streaming_edit_peak_gib": 32.31,
+        "n_gpus_fp8": 128,
+        "total_train_tokens_b": 419.4,
+        "computed_train_days": 6.18
+      },
+      {
+        "name": "Theta-Next-72B",
+        "exact_params_b": 72.55,
+        "resident_bf16_gib": 135.14,
+        "streaming_edit_peak_gib": 144.02,
+        "n_gpus_fp8": 512,
+        "total_train_tokens_b": 1006.6,
+        "computed_train_days": 19.42
+      }
+    ],
+    "PIPELINE_SHARD": {
+      "raw_7b_bf16_mib": 13803.5,
+      "tnxt_7b_spectral_mib": 126.88,
+      "storage_compression_x": 108.8
+    }
+  },
+  "all_seeds": {
+    "20261208": {
+      "PRACTICE-01": {
+        "steering_angle_rad": 0.28,
+        "naive_base_curvature_loss": 99.4465,
+        "binls_base_curvature_loss": 4.985e-05,
+        "target_projection_gain_naive": 2.6111,
+        "target_projection_gain_binls": 3.1266,
+        "base_leakage_norm": 6.289e-16
+      },
+      "PRACTICE-02": {
+        "layer_bf16_gib": 1.594,
+        "total_80l_bf16_gib": 127.5,
+        "bus_fp32_mib": 6.25,
+        "peak_vram_gib": 9.31,
+        "harm_redline_leakage": 9.437e-17,
+        "two_pass_nvme_sec_at_6p2gibs": 41.13
+      },
+      "PRACTICE-03": {
+        "unaligned_merge_rel_err": 1.1877,
+        "stc_isotropic_merge_rel_err": 0.3002,
+        "stc_curvature_frechet_rel_err": 1e-06,
+        "frechet_error_reduction_vs_iso_x": 333334.0
+      },
+      "PRACTICE-04": {
+        "n_shot": 32,
+        "initial_test_mse": 0.025,
+        "raw_ft_overfit_test_mse": 0.0347,
+        "ttla_10step_test_mse": 0.0242,
+        "overfit_error_reduction_x": 1.44,
+        "sgmv_64tenants_r16_vram_mib": 1024.0
+      },
+      "PRACTICE-05": {
+        "vit384_eliminated_pad_pct": 25.0,
+        "width_compression_pct": 25.0,
+        "naive_truncation_rel_err": 0.5996,
+        "spectral_recompile_rel_err": 0.0009,
+        "error_reduction_x": 702.02
+      },
+      "PRACTICE-06": {
+        "raw_hessian_cond": 900.0,
+        "preconditioned_latent_cond": 1.0,
+        "raw_steps_to_1pct": 1402,
+        "latent_steps_to_1pct": 3,
+        "step_speedup_x": 467.3
+      },
+      "PRACTICE-07": {
+        "split_factor_k": 3,
+        "router_bias_shift": -1.098612,
+        "exact_split_max_output_drift": 4.441e-16,
+        "zero_sum_symbreak_max_output_drift": 8.882e-16
+      },
+      "PRACTICE-08": {
+        "raw_weight_abs_cosine_obfuscated": 0.0106,
+        "cross_layer_trace_gram_cos": 0.99662,
+        "max_indep_trace_gram_cos": 0.1104,
+        "forensic_z_score_sigma": 19.12
+      },
+      "PRACTICE-09": {
+        "mp_upper_edge": 0.0576,
+        "trojan_top1_sv": 0.3296,
+        "top1_normalized_ipr": 31.1,
+        "bulk_gaussian_ipr": 2.92,
+        "trojan_gain_suppression_pct": 98.43,
+        "benign_full_layer_rel_drift": 0.00513
+      },
+      "PIPELINE_JS_TRAP": {
+        "controlled_weight_r2": 0.892,
+        "sharp_dir_js_div": 0.4021,
+        "flat_dir_js_div": 0.00063,
+        "js_ratio_at_equal_r2": 637.6
+      },
+      "PIPELINE_SPECS": [
+        {
+          "name": "Theta-Next-3B",
+          "exact_params_b": 3.03,
+          "resident_bf16_gib": 5.64,
+          "streaming_edit_peak_gib": 9.37,
+          "n_gpus_fp8": 32,
+          "total_train_tokens_b": 167.8,
+          "computed_train_days": 2.16
+        },
+        {
+          "name": "Theta-Next-14B",
+          "exact_params_b": 13.85,
+          "resident_bf16_gib": 25.79,
+          "streaming_edit_peak_gib": 32.31,
+          "n_gpus_fp8": 128,
+          "total_train_tokens_b": 419.4,
+          "computed_train_days": 6.18
+        },
+        {
+          "name": "Theta-Next-72B",
+          "exact_params_b": 72.55,
+          "resident_bf16_gib": 135.14,
+          "streaming_edit_peak_gib": 144.02,
+          "n_gpus_fp8": 512,
+          "total_train_tokens_b": 1006.6,
+          "computed_train_days": 19.42
+        }
+      ],
+      "PIPELINE_SHARD": {
+        "raw_7b_bf16_mib": 13803.5,
+        "tnxt_7b_spectral_mib": 126.88,
+        "storage_compression_x": 108.8
+      }
+    },
+    "20261209": {
+      "PRACTICE-01": {
+        "steering_angle_rad": 0.28,
+        "naive_base_curvature_loss": 99.4465,
+        "binls_base_curvature_loss": 4.985e-05,
+        "target_projection_gain_naive": 2.6111,
+        "target_projection_gain_binls": 3.1266,
+        "base_leakage_norm": 7.375e-16
+      },
+      "PRACTICE-02": {
+        "layer_bf16_gib": 1.594,
+        "total_80l_bf16_gib": 127.5,
+        "bus_fp32_mib": 6.25,
+        "peak_vram_gib": 9.31,
+        "harm_redline_leakage": 1.536e-16,
+        "two_pass_nvme_sec_at_6p2gibs": 41.13
+      },
+      "PRACTICE-03": {
+        "unaligned_merge_rel_err": 1.1614,
+        "stc_isotropic_merge_rel_err": 0.3037,
+        "stc_curvature_frechet_rel_err": 1e-06,
+        "frechet_error_reduction_vs_iso_x": 333334.0
+      },
+      "PRACTICE-04": {
+        "n_shot": 32,
+        "initial_test_mse": 0.0424,
+        "raw_ft_overfit_test_mse": 0.0463,
+        "ttla_10step_test_mse": 0.0388,
+        "overfit_error_reduction_x": 1.19,
+        "sgmv_64tenants_r16_vram_mib": 1024.0
+      },
+      "PRACTICE-05": {
+        "vit384_eliminated_pad_pct": 25.0,
+        "width_compression_pct": 25.0,
+        "naive_truncation_rel_err": 0.3614,
+        "spectral_recompile_rel_err": 0.001,
+        "error_reduction_x": 375.4
+      },
+      "PRACTICE-06": {
+        "raw_hessian_cond": 900.0,
+        "preconditioned_latent_cond": 1.0,
+        "raw_steps_to_1pct": 1219,
+        "latent_steps_to_1pct": 2,
+        "step_speedup_x": 609.5
+      },
+      "PRACTICE-07": {
+        "split_factor_k": 3,
+        "router_bias_shift": -1.098612,
+        "exact_split_max_output_drift": 4.441e-16,
+        "zero_sum_symbreak_max_output_drift": 6.661e-16
+      },
+      "PRACTICE-08": {
+        "raw_weight_abs_cosine_obfuscated": 0.0137,
+        "cross_layer_trace_gram_cos": 0.99646,
+        "max_indep_trace_gram_cos": 0.121,
+        "forensic_z_score_sigma": 17.02
+      },
+      "PRACTICE-09": {
+        "mp_upper_edge": 0.0585,
+        "trojan_top1_sv": 0.3271,
+        "top1_normalized_ipr": 31.08,
+        "bulk_gaussian_ipr": 2.92,
+        "trojan_gain_suppression_pct": 98.4,
+        "benign_full_layer_rel_drift": 0.00565
+      },
+      "PIPELINE_JS_TRAP": {
+        "controlled_weight_r2": 0.892,
+        "sharp_dir_js_div": 0.2898,
+        "flat_dir_js_div": 0.00077,
+        "js_ratio_at_equal_r2": 378.2
+      },
+      "PIPELINE_SPECS": [
+        {
+          "name": "Theta-Next-3B",
+          "exact_params_b": 3.03,
+          "resident_bf16_gib": 5.64,
+          "streaming_edit_peak_gib": 9.37,
+          "n_gpus_fp8": 32,
+          "total_train_tokens_b": 167.8,
+          "computed_train_days": 2.16
+        },
+        {
+          "name": "Theta-Next-14B",
+          "exact_params_b": 13.85,
+          "resident_bf16_gib": 25.79,
+          "streaming_edit_peak_gib": 32.31,
+          "n_gpus_fp8": 128,
+          "total_train_tokens_b": 419.4,
+          "computed_train_days": 6.18
+        },
+        {
+          "name": "Theta-Next-72B",
+          "exact_params_b": 72.55,
+          "resident_bf16_gib": 135.14,
+          "streaming_edit_peak_gib": 144.02,
+          "n_gpus_fp8": 512,
+          "total_train_tokens_b": 1006.6,
+          "computed_train_days": 19.42
+        }
+      ],
+      "PIPELINE_SHARD": {
+        "raw_7b_bf16_mib": 13803.5,
+        "tnxt_7b_spectral_mib": 126.88,
+        "storage_compression_x": 108.8
+      }
+    },
+    "20261210": {
+      "PRACTICE-01": {
+        "steering_angle_rad": 0.28,
+        "naive_base_curvature_loss": 99.4465,
+        "binls_base_curvature_loss": 4.985e-05,
+        "target_projection_gain_naive": 2.6111,
+        "target_projection_gain_binls": 3.1266,
+        "base_leakage_norm": 6.735e-16
+      },
+      "PRACTICE-02": {
+        "layer_bf16_gib": 1.594,
+        "total_80l_bf16_gib": 127.5,
+        "bus_fp32_mib": 6.25,
+        "peak_vram_gib": 9.31,
+        "harm_redline_leakage": 6.382e-17,
+        "two_pass_nvme_sec_at_6p2gibs": 41.13
+      },
+      "PRACTICE-03": {
+        "unaligned_merge_rel_err": 1.1729,
+        "stc_isotropic_merge_rel_err": 0.3056,
+        "stc_curvature_frechet_rel_err": 1e-06,
+        "frechet_error_reduction_vs_iso_x": 333334.0
+      },
+      "PRACTICE-04": {
+        "n_shot": 32,
+        "initial_test_mse": 0.0215,
+        "raw_ft_overfit_test_mse": 0.0235,
+        "ttla_10step_test_mse": 0.0204,
+        "overfit_error_reduction_x": 1.15,
+        "sgmv_64tenants_r16_vram_mib": 1024.0
+      },
+      "PRACTICE-05": {
+        "vit384_eliminated_pad_pct": 25.0,
+        "width_compression_pct": 25.0,
+        "naive_truncation_rel_err": 0.3669,
+        "spectral_recompile_rel_err": 0.0009,
+        "error_reduction_x": 431.46
+      },
+      "PRACTICE-06": {
+        "raw_hessian_cond": 900.0,
+        "preconditioned_latent_cond": 1.0,
+        "raw_steps_to_1pct": 1488,
+        "latent_steps_to_1pct": 3,
+        "step_speedup_x": 496.0
+      },
+      "PRACTICE-07": {
+        "split_factor_k": 3,
+        "router_bias_shift": -1.098612,
+        "exact_split_max_output_drift": 6.661e-16,
+        "zero_sum_symbreak_max_output_drift": 8.882e-16
+      },
+      "PRACTICE-08": {
+        "raw_weight_abs_cosine_obfuscated": 0.0115,
+        "cross_layer_trace_gram_cos": 0.99673,
+        "max_indep_trace_gram_cos": 0.1282,
+        "forensic_z_score_sigma": 15.13
+      },
+      "PRACTICE-09": {
+        "mp_upper_edge": 0.057,
+        "trojan_top1_sv": 0.3267,
+        "top1_normalized_ipr": 31.21,
+        "bulk_gaussian_ipr": 3.03,
+        "trojan_gain_suppression_pct": 98.59,
+        "benign_full_layer_rel_drift": 0.005
+      },
+      "PIPELINE_JS_TRAP": {
+        "controlled_weight_r2": 0.892,
+        "sharp_dir_js_div": 0.3872,
+        "flat_dir_js_div": 0.00048,
+        "js_ratio_at_equal_r2": 804.3
+      },
+      "PIPELINE_SPECS": [
+        {
+          "name": "Theta-Next-3B",
+          "exact_params_b": 3.03,
+          "resident_bf16_gib": 5.64,
+          "streaming_edit_peak_gib": 9.37,
+          "n_gpus_fp8": 32,
+          "total_train_tokens_b": 167.8,
+          "computed_train_days": 2.16
+        },
+        {
+          "name": "Theta-Next-14B",
+          "exact_params_b": 13.85,
+          "resident_bf16_gib": 25.79,
+          "streaming_edit_peak_gib": 32.31,
+          "n_gpus_fp8": 128,
+          "total_train_tokens_b": 419.4,
+          "computed_train_days": 6.18
+        },
+        {
+          "name": "Theta-Next-72B",
+          "exact_params_b": 72.55,
+          "resident_bf16_gib": 135.14,
+          "streaming_edit_peak_gib": 144.02,
+          "n_gpus_fp8": 512,
+          "total_train_tokens_b": 1006.6,
+          "computed_train_days": 19.42
+        }
+      ],
+      "PIPELINE_SHARD": {
+        "raw_7b_bf16_mib": 13803.5,
+        "tnxt_7b_spectral_mib": 126.88,
+        "storage_compression_x": 108.8
+      }
+    }
+  }
+}

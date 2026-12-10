@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use Theta-Next operators, verification suites, or monographs in your research, please cite:"
+title: "Theta-Next: Parameter Manifolds and the Read-Write Foundation"
+authors:
+  - name: "AI"
+version: "1.0.0"
+date-released: "2026-12-09"
+license: "MIT"
+keywords:
+  - weight-space-learning
+  - foundation-models
+  - model-merging
+  - llm-post-training
+  - null-space-surgery
+  - riemannian-flow-matching

@@ -1,0 +1,14 @@
+# Python & PyTorch artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+dist/
+build/
+*.tnxt
+
+# Keep heavy 300-page PDFs & social drafts out of git history; upload PDFs via GitHub Releases v1.0.0!
+release_assets/
+launch_kit/
+publish_to_github.sh
+ipad_publish.py
